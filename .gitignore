@@ -1,0 +1,23 @@
+# Exclude Large Datasets
+dataset1/
+dataset2/
+dataset3/
+
+# Exclude Virtual Environment
+.venv/
+venv/
+env/
+
+# Python and Jupyter artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Tensorboard Logs
+logs/
+
+# Clinical Metadata (Optional - keeps BCDR safe but ignores temp/backups)
+# If you want to exclude ALL Excel files, uncomment next line:
+# *.xlsx

@@ -1,0 +1,15 @@
+pandas
+numpy
+opencv-python
+torch
+torchvision
+stable-baselines3
+gymnasium
+scikit-learn
+seaborn
+matplotlib
+openpyxl
+shimmy
+tensorboard
+tqdm
+rich
